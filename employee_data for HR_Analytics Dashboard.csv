@@ -1,0 +1,311 @@
+Employee Name,Emp ID,Marital Status ,Gender ID,Employment Status,Department,Performance Score,Nationality,Salary,Terminated,Position,Position ID,Date of Hire,Date of Termination,Termination Reason,Manager Name,Manager ID,Recruitment Source,Performance Category,Engagement Score,Employee Satisfaction,Special Projects Count,Last Performance Review Rate,Absences (Last 30 days),Late (Last 30 days)
+Ishaan Patel,1000,Married,Male,Active ,Marketing,2,Indian,96658,0,Marketing Manager,1,21-04-2018,Active,N/A - Still Employed,Aaron Parker,2062,Employee Referral,Lower,1,5,4,2,8,10
+Tammy Jones,1001,Widow,Male,Terminated for Cause,Sales,5,Australian,66904,1,Sales Manager,2,06-09-2015,20-08-2023,Another position,Elizabeth Archer,2319,LinkedIn,Lower,1,1,3,2,2,0
+Jeffrey Williams,1002,Separated,Male,Terminated for Cause,Operations,1,African,82682,1,Operations Manager,1,14-06-2018,29-05-2023,Another position,Lori Jones,2074,Employee Referral,Lower,3,4,1,5,3,4
+April Allen,1003,Married,Female,Terminated for Cause,IT,6,African,62489,1,Data Analyst,2,05-02-2018,18-07-2025,Another position,Alexa Vega,2482,Job Fair,Average,3,3,1,0,0,9
+Brianna Stone,1004,Divorced,Female,Active ,Sales,3,British,112047,0,Sales Executive,1,07-01-2023,Active,N/A - Still Employed,Robert Rivera,2442,LinkedIn,Lower,3,4,1,3,4,3
+Kathleen Lopez,1005,Separated,Female,Active ,Operations,5,African,106374,0,Logistics Coordinator,2,09-04-2016,Active,N/A - Still Employed,Jennifer Wiley PhD,2234,Website,Lower,4,5,3,2,2,2
+Sarah Davis,1006,Separated,Female,Active ,Customer Support,4,American,33525,0,Team Leader,2,21-06-2025,Active,N/A - Still Employed,Kevin Hughes,2101,Google Search,Lower,2,3,2,0,1,9
+Aditya Singh,1007,Married,Male,Active ,Operations,3,Indian,92804,0,Process Analyst,3,13-06-2020,Active,N/A - Still Employed,Emily Juarez,2082,Indeed,Lower,5,3,2,3,3,6
+Alison Prince,1008,Married,Male,Terminated for Cause,Sales,5,British,117654,1,Sales Manager,2,22-01-2025,03-02-2025,Another position,Chloe Miller,2206,Job Fair,Lower,3,5,0,3,8,0
+Andrea Hurst,1009,Married,Female,Active ,IT,7,Australian,98746,0,Data Analyst,2,15-10-2017,Active,N/A - Still Employed,Lisa Harris,2537,Website,Average,5,3,1,0,6,7
+Connie Kelly,1010,Single,Female,Retired,Finance,7,American,72065,1,Finance Manager,3,28-02-2018,07-05-2020,Retired,Hannah Nelson,2206,Google Search,Average,5,3,1,4,7,10
+William Washington,1011,Single,Male,Active ,Finance,2,British,104193,0,Accountant,1,03-02-2016,Active,N/A - Still Employed,Kari White,2612,Google Search,Lower,2,5,1,3,7,7
+Theodore Strickland,1012,Married,Male,Active ,Customer Support,10,British,96798,0,Team Leader,2,28-05-2022,Active,N/A - Still Employed,Jeremy Sanchez,2650,LinkedIn,Exceeds Limit,5,1,4,2,0,1
+Shaurya Singh,1013,Married,Male,Terminated for Cause,Customer Support,1,Indian,106621,1,Support Executive,1,24-11-2019,04-05-2024,Another position,Christopher Rogers,2017,Indeed,Lower,4,4,1,3,1,5
+Christine Casey,1014,Single,Female,Voluntarily,Sales,1,Australian,86392,1,Business Development,3,10-03-2024,21-03-2025,Resigned,Sean Miller,2650,Indeed,Lower,4,5,1,4,1,0
+Navya Nair,1015,Separated,Female,Active ,Customer Support,1,Indian,101058,0,Support Executive,1,10-11-2016,Active,N/A - Still Employed,Nicholas Tucker,2753,LinkedIn,Lower,2,4,0,5,9,5
+Stephanie Adams,1016,Widow,Female,Active ,Sales,8,American,101568,0,Business Development,3,14-12-2020,Active,N/A - Still Employed,Dr. Andrea Griffin MD,2623,Indeed,Fully Meets,5,1,2,3,10,3
+David Dougherty,1017,Widow,Male,Active ,Finance,1,American,56794,0,Finance Analyst,2,01-11-2018,Active,N/A - Still Employed,John Gray,2209,Google Search,Lower,3,5,1,1,5,8
+Ananya Thakur,1018,Widow,Female,Active ,Customer Support,10,Indian,108764,0,Customer Care,3,16-01-2021,Active,N/A - Still Employed,Jessica Hughes,2512,LinkedIn,Exceeds Limit,1,3,0,5,10,0
+Richard Kim,1019,Single,Male,Active ,Customer Support,1,American,96653,0,Team Leader,2,13-10-2015,Active,N/A - Still Employed,Amanda Flores,2211,LinkedIn,Lower,3,1,3,3,8,1
+Patrick Smith,1020,Married,Male,Active ,Finance,4,American,39933,0,Finance Manager,3,13-10-2021,Active,N/A - Still Employed,Joseph Burton,2072,Indeed,Lower,5,3,2,0,7,9
+James Mason,1021,Widow,Male,Retired,HR,9,African,114249,1,HR Executive,2,19-07-2018,06-09-2019,Retired,William Murray,2102,Indeed,Fully Meets,5,2,0,0,5,0
+Kristin Anderson,1022,Widow,Female,Terminated for Cause,Customer Support,8,American,100635,1,Team Leader,2,02-09-2023,15-05-2025,Another position,Ariel Vega,2868,Google Search,Fully Meets,1,3,1,1,10,5
+Destiny Clayton,1023,Single,Female,Active ,Operations,7,British,51227,0,Operations Manager,1,30-07-2017,Active,N/A - Still Employed,Jennifer Washington,2815,Indeed,Average,4,4,2,5,9,9
+Ishaan Yadav,1024,Single,Male,Active ,HR,2,Indian,49985,0,HR Manager,1,01-09-2024,Active,N/A - Still Employed,David Hogan,2933,LinkedIn,Lower,5,3,2,4,8,9
+Courtney Joyce,1025,Divorced,Female,Voluntarily,Customer Support,3,American,86312,1,Team Leader,2,26-10-2017,10-09-2021,Resigned,Joanna Alexander,2921,Indeed,Lower,3,1,5,2,1,5
+Adam Frost,1026,Divorced,Male,Active ,Sales,9,British,37889,0,Sales Manager,2,31-05-2020,Active,N/A - Still Employed,Alyssa Baird,2641,Google Search,Fully Meets,2,1,0,5,6,4
+Cheryl Rosales,1027,Single,Male,Active ,Finance,2,American,102797,0,Finance Manager,3,12-07-2017,Active,N/A - Still Employed,Alicia Johnson,2494,Employee Referral,Lower,3,5,5,5,7,7
+Katie Sandoval,1028,Separated,Female,Active ,IT,8,Australian,67611,0,Data Analyst,2,22-04-2020,Active,N/A - Still Employed,Lindsey Moreno,2115,Employee Referral,Fully Meets,1,2,5,5,2,10
+Lori Collins,1029,Divorced,Female,Retired,Customer Support,4,African,64706,1,Team Leader,2,23-02-2024,28-02-2024,Retired,Gregory Wolfe,2904,Website,Lower,2,3,0,5,5,7
+Mr. Brian Smith,1030,Married,Male,Terminated for Cause,Finance,5,American,46218,1,Finance Analyst,2,27-08-2021,07-07-2022,Another position,Susan Pacheco,2919,Google Search,Lower,5,5,1,4,7,7
+Danielle Fernandez,1031,Widow,Male,Active ,IT,10,British,51755,0,System Admin,3,21-04-2018,Active,N/A - Still Employed,Matthew Frazier,2830,Google Search,Exceeds Limit,5,4,4,0,4,3
+Henry Johnson,1032,Widow,Male,Retired,Finance,4,American,73420,1,Accountant,1,13-07-2019,21-12-2023,Retired,Danielle George,2872,Indeed,Lower,1,3,1,4,0,6
+Melissa Wilcox DVM,1033,Separated,Female,Active ,HR,5,British,39108,0,Recruiter,3,09-06-2018,Active,N/A - Still Employed,Sheila Wilkins,2748,LinkedIn,Lower,5,5,4,2,4,8
+Lisa Christian,1034,Single,Female,Retired,IT,2,British,87663,1,Software Engineer,1,07-03-2016,16-01-2018,Retired,Heather Gilbert,2520,Google Search,Lower,2,4,3,2,0,0
+Dr. Kerri Roberts,1035,Married,Male,Terminated for Cause,Finance,9,Australian,39876,1,Accountant,1,17-12-2016,18-09-2018,Another position,Edward Key,2286,Indeed,Fully Meets,3,4,3,1,2,5
+Pamela Pollard,1036,Separated,Female,Active ,Sales,5,American,95521,0,Sales Executive,1,09-12-2019,Active,N/A - Still Employed,Elizabeth Greene,2831,Job Fair,Lower,3,1,0,4,2,0
+Lisa Vaughan,1037,Single,Female,Active ,Marketing,8,British,34702,0,Marketing Manager,1,15-12-2024,Active,N/A - Still Employed,Nicole Murphy,2875,Google Search,Fully Meets,1,2,3,0,3,2
+Riya Patel,1038,Single,Female,Voluntarily,Operations,10,Indian,89660,1,Operations Manager,1,22-03-2025,01-07-2025,Resigned,David Kelley,2367,Job Fair,Exceeds Limit,5,2,1,1,2,8
+James Thompson,1039,Separated,Male,Active ,HR,6,African,73073,0,HR Manager,1,24-04-2019,Active,N/A - Still Employed,Dana Hunt,2693,Indeed,Average,4,3,0,5,8,1
+Mary Ferguson,1040,Married,Female,Active ,IT,2,American,114345,0,Software Engineer,1,04-12-2024,Active,N/A - Still Employed,Christina Wyatt,2124,Website,Lower,5,5,0,3,3,4
+Calvin Soto,1041,Widow,Male,Active ,Customer Support,1,American,74951,0,Customer Care,3,14-11-2017,Active,N/A - Still Employed,Aaron Dixon,2990,Indeed,Lower,2,1,0,3,9,5
+Michael Ross,1042,Single,Male,Terminated for Cause,Marketing,1,American,87818,1,SEO Specialist,2,25-02-2017,15-05-2019,Another position,Timothy Osborne,2674,Google Search,Lower,1,3,1,2,8,9
+Ronald Leonard,1043,Married,Male,Active ,Customer Support,6,American,38264,0,Customer Care,3,09-08-2025,Active,N/A - Still Employed,Steven Ochoa,2022,Google Search,Average,1,4,0,0,10,3
+Dana Schultz,1044,Single,Female,Terminated for Cause,Sales,1,American,100919,1,Sales Manager,2,24-09-2019,29-11-2020,Another position,Katherine Kelly,2293,Indeed,Lower,2,4,0,2,5,2
+Beverly Wright,1045,Widow,Female,Terminated for Cause,Marketing,1,British,79256,1,SEO Specialist,2,04-02-2018,28-05-2022,Another position,Ryan Salas,2421,Indeed,Lower,4,5,1,0,7,0
+Kevin Wagner,1046,Widow,Male,Terminated for Cause,HR,4,American,96869,1,HR Manager,1,30-05-2022,21-12-2022,Another position,Tanya Lee,2279,Job Fair,Lower,1,4,5,2,0,9
+Scott Sweeney,1047,Separated,Male,Voluntarily,Marketing,5,African,62195,1,SEO Specialist,2,10-06-2016,06-12-2020,Resigned,Jim Watson,2817,Indeed,Lower,5,1,3,2,6,5
+Monica Peterson,1048,Separated,Female,Active ,Sales,1,British,114253,0,Business Development,3,07-01-2019,Active,N/A - Still Employed,Deborah Ferguson,2899,Employee Referral,Lower,3,4,4,4,0,9
+Andrew Moss,1049,Single,Male,Active ,Finance,3,British,48595,0,Finance Analyst,2,27-07-2017,Active,N/A - Still Employed,Dale Doyle,2337,Indeed,Lower,3,2,5,3,1,9
+Alisha Kim,1050,Married,Female,Active ,Operations,8,British,65472,0,Operations Manager,1,14-09-2024,Active,N/A - Still Employed,Joanna Suarez,2708,Job Fair,Fully Meets,2,2,1,2,1,9
+Rhonda Oliver,1051,Divorced,Male,Terminated for Cause,Finance,3,African,57989,1,Accountant,1,10-10-2018,23-08-2023,Another position,David Friedman,2259,Employee Referral,Lower,1,5,1,0,2,3
+Cameron Nichols,1052,Single,Male,Terminated for Cause,Marketing,10,American,111533,1,Marketing Manager,1,28-02-2024,27-06-2024,Another position,Amber Palmer,2906,Website,Exceeds Limit,5,3,3,3,5,4
+Alexander Curry,1053,Widow,Male,Terminated for Cause,Operations,10,Australian,71639,1,Process Analyst,3,01-09-2021,24-05-2023,Another position,Patricia Hicks,2646,Employee Referral,Exceeds Limit,1,1,0,1,9,3
+Melissa Stevenson,1054,Married,Female,Terminated for Cause,Marketing,5,Australian,51461,1,Content Writer,3,01-05-2021,08-07-2023,Another position,Colton Green,2858,Google Search,Lower,4,1,2,2,8,0
+Robert Peck III,1055,Separated,Male,Active ,Sales,6,British,96151,0,Sales Executive,1,16-04-2021,Active,N/A - Still Employed,Brandon Petty,2727,Job Fair,Average,3,4,1,4,10,6
+George Knight,1056,Married,Male,Active ,Operations,10,American,67100,0,Logistics Coordinator,2,27-09-2020,Active,N/A - Still Employed,Scott Jones,2098,Google Search,Exceeds Limit,5,5,3,5,1,1
+Amanda Berry,1057,Married,Female,Terminated for Cause,IT,9,American,75345,1,Data Analyst,2,03-09-2022,28-11-2022,Another position,Heidi Allison,2763,Indeed,Fully Meets,3,4,2,5,6,1
+Gabriela Thomas,1058,Divorced,Female,Active ,HR,9,Australian,85986,0,HR Executive,2,22-03-2021,Active,N/A - Still Employed,Christopher Smith,2585,Job Fair,Fully Meets,2,4,4,2,8,7
+Caleb Martin,1059,Single,Male,Active ,HR,5,British,75454,0,HR Executive,2,08-11-2023,Active,N/A - Still Employed,David Cox,2882,Google Search,Lower,4,3,5,4,5,7
+Kevin Fitzpatrick,1060,Divorced,Male,Voluntarily,IT,9,Australian,77271,1,Data Analyst,2,05-06-2019,28-11-2024,Resigned,Jessica Martinez,2003,Website,Fully Meets,5,1,3,2,6,5
+Jeffery Cook,1061,Separated,Male,Active ,Operations,4,British,49521,0,Process Analyst,3,03-10-2017,Active,N/A - Still Employed,David Williams,2167,Employee Referral,Lower,5,5,1,3,1,2
+Cassandra Rowe,1062,Single,Female,Active ,IT,5,Australian,87212,0,Software Engineer,1,06-08-2017,Active,N/A - Still Employed,Mark Thompson,2330,LinkedIn,Lower,5,3,0,1,0,3
+Bailey Rosales,1063,Widow,Female,Active ,Marketing,8,Australian,73894,0,Marketing Manager,1,18-10-2023,Active,N/A - Still Employed,Chad Davidson,2011,Job Fair,Fully Meets,3,3,1,2,0,0
+Mrs. Cheryl Ellison,1064,Divorced,Female,Voluntarily,Operations,8,American,64788,1,Operations Manager,1,22-09-2022,12-11-2023,Resigned,Jennifer Jones,2929,Google Search,Fully Meets,3,4,1,3,3,9
+Michael Stone,1065,Separated,Male,Retired,IT,10,American,107688,1,Data Analyst,2,05-10-2023,11-03-2024,Retired,Evan Weber,2171,Indeed,Exceeds Limit,4,3,2,2,4,4
+Warren Young,1066,Divorced,Male,Terminated for Cause,Customer Support,8,Australian,42149,1,Support Executive,1,27-07-2024,30-05-2025,Another position,Justin Franco,2420,Website,Fully Meets,3,2,3,0,5,6
+Anthony Macias,1067,Single,Male,Voluntarily,Finance,10,American,107591,1,Finance Manager,3,03-05-2025,13-06-2025,Resigned,Craig Navarro,2654,Google Search,Exceeds Limit,5,2,5,5,1,3
+Melissa Richards,1068,Married,Female,Terminated for Cause,Sales,6,Australian,81001,1,Sales Executive,1,19-12-2019,06-08-2020,Another position,Alyssa Cohen,2736,Indeed,Average,1,4,1,0,9,3
+Nicholas Watson,1069,Widow,Male,Voluntarily,Sales,9,Australian,77739,1,Sales Executive,1,07-06-2019,07-11-2024,Resigned,Calvin Sawyer,2103,Job Fair,Fully Meets,2,2,2,4,10,0
+Michelle Harrison,1070,Divorced,Female,Active ,HR,7,American,56495,0,HR Executive,2,05-11-2015,Active,N/A - Still Employed,Sean Castillo,2659,Job Fair,Average,5,3,5,4,9,1
+Kevin Brady,1071,Divorced,Male,Terminated for Cause,IT,4,British,63312,1,System Admin,3,22-12-2017,04-07-2018,Another position,Jason Williams,2941,Website,Lower,1,5,4,4,8,0
+Robert Price,1072,Married,Male,Terminated for Cause,Operations,9,African,48456,1,Logistics Coordinator,2,03-09-2021,05-01-2022,Another position,Brenda Briggs,2809,Job Fair,Fully Meets,1,2,0,0,3,1
+Richard Hart,1073,Divorced,Male,Retired,Marketing,9,British,93925,1,Content Writer,3,26-01-2024,16-01-2025,Retired,Emily Anderson,2949,Website,Fully Meets,2,2,3,4,7,3
+Brenda Freeman,1074,Divorced,Female,Terminated for Cause,IT,4,African,107050,1,Software Engineer,1,09-07-2017,16-08-2018,Another position,Lisa Carter,2333,Google Search,Lower,4,2,1,3,2,10
+Joshua Sharp,1075,Married,Male,Terminated for Cause,Finance,7,American,79340,1,Finance Analyst,2,23-06-2019,17-11-2021,Another position,Ryan Lopez,2249,Google Search,Average,2,1,0,1,6,2
+Cristina Kim,1076,Single,Male,Active ,IT,5,African,105481,0,Software Engineer,1,04-02-2018,Active,N/A - Still Employed,Jared Carter,2586,Website,Lower,1,5,0,4,7,4
+David Walker,1077,Married,Male,Voluntarily,HR,2,American,67112,1,HR Manager,1,25-01-2019,03-05-2023,Resigned,Kelly Hammond,2974,Employee Referral,Lower,4,3,5,5,8,5
+Jerry Carpenter,1078,Divorced,Male,Active ,Operations,1,Australian,109764,0,Operations Manager,1,11-04-2022,Active,N/A - Still Employed,Amanda Thompson,2762,Indeed,Lower,5,2,2,3,1,5
+Jon Edwards,1079,Single,Male,Voluntarily,Sales,1,British,59454,1,Business Development,3,21-04-2024,16-09-2024,Resigned,Debra Garza,2426,Employee Referral,Lower,3,3,1,0,0,6
+Colton Garcia,1080,Married,Male,Active ,Finance,4,African,41601,0,Accountant,1,24-04-2018,Active,N/A - Still Employed,Julia Cobb,2244,Google Search,Lower,1,4,5,0,8,9
+Kristen Lee,1081,Married,Male,Terminated for Cause,HR,8,African,64389,1,HR Manager,1,22-11-2020,21-01-2021,Another position,Randy Martin,2567,Employee Referral,Fully Meets,3,3,1,4,10,5
+Makayla Costa,1082,Single,Female,Active ,Operations,7,African,45239,0,Logistics Coordinator,2,07-03-2017,Active,N/A - Still Employed,Sharon Soto,2616,Employee Referral,Average,1,4,1,1,10,4
+Joseph Lopez Jr.,1083,Separated,Male,Active ,Customer Support,2,African,96362,0,Team Leader,2,31-07-2023,Active,N/A - Still Employed,Rhonda Bell,2689,Website,Lower,4,5,2,4,9,3
+Lori Reed,1084,Divorced,Female,Active ,Marketing,3,Australian,67339,0,Content Writer,3,10-07-2023,Active,N/A - Still Employed,James Hodges,2568,Employee Referral,Lower,4,3,4,5,6,8
+Jeffrey Bradley,1085,Divorced,Male,Terminated for Cause,Finance,8,African,90942,1,Accountant,1,04-02-2021,02-09-2022,Another position,Melissa Arnold,2254,Job Fair,Fully Meets,4,3,1,4,2,6
+Tony Reynolds,1086,Widow,Male,Active ,Marketing,7,Australian,100714,0,Content Writer,3,30-11-2016,Active,N/A - Still Employed,Misty Chen,2181,Website,Average,5,1,0,5,0,0
+Reyansh Reddy,1087,Divorced,Male,Retired,Finance,3,Indian,65605,1,Accountant,1,08-09-2018,23-06-2025,Retired,Jennifer Bishop,2494,Google Search,Lower,4,1,3,0,5,4
+Shannon Wheeler,1088,Divorced,Female,Active ,Operations,8,British,87962,0,Process Analyst,3,22-05-2022,Active,N/A - Still Employed,James Martinez,2277,Google Search,Fully Meets,3,5,4,4,0,0
+Danielle Haney,1089,Separated,Male,Retired,Customer Support,7,African,48022,1,Team Leader,2,05-06-2020,12-05-2024,Retired,Bryan Roberts,2500,Google Search,Average,5,3,3,0,3,4
+Sai Reddy,1090,Divorced,Male,Active ,Operations,9,Indian,32572,0,Process Analyst,3,13-12-2022,Active,N/A - Still Employed,Whitney Ward,2267,Employee Referral,Fully Meets,3,3,2,2,7,10
+Laurie Johnson,1091,Widow,Female,Active ,Finance,2,American,59275,0,Finance Manager,3,07-03-2024,Active,N/A - Still Employed,Hailey Chang,2723,LinkedIn,Lower,4,4,5,5,6,2
+Kristin Jackson,1092,Married,Female,Active ,Customer Support,3,Australian,79909,0,Customer Care,3,25-04-2024,Active,N/A - Still Employed,Mr. Kevin Morales,2309,Job Fair,Lower,3,4,0,2,6,8
+Susan Obrien,1093,Single,Female,Voluntarily,Customer Support,9,African,66368,1,Team Leader,2,30-05-2023,10-05-2025,Resigned,Lawrence Watkins,2772,Google Search,Fully Meets,2,2,4,5,6,2
+Ebony Leonard,1094,Separated,Female,Terminated for Cause,HR,7,British,106949,1,Recruiter,3,05-05-2022,18-11-2024,Another position,Katelyn Miller,2380,Job Fair,Average,5,2,0,4,4,5
+Nathan Johnson,1095,Widow,Male,Terminated for Cause,Sales,2,African,76775,1,Sales Executive,1,03-05-2022,03-04-2025,Another position,Mark Wilcox,2508,Indeed,Lower,3,1,2,5,6,4
+Sharon Donaldson,1096,Separated,Male,Active ,Operations,8,American,46122,0,Process Analyst,3,27-10-2020,Active,N/A - Still Employed,Amanda Cook,2189,Google Search,Fully Meets,5,1,5,4,8,9
+Sean Barker,1097,Divorced,Male,Terminated for Cause,HR,8,Australian,78046,1,HR Manager,1,24-11-2018,09-01-2021,Another position,Chad Jenkins,2823,Website,Fully Meets,5,5,5,0,0,4
+Ivan Dominguez,1098,Married,Male,Retired,Finance,3,British,109758,1,Finance Manager,3,30-12-2015,01-04-2025,Retired,Robert Berger,2709,Website,Lower,3,4,5,5,1,8
+Amanda Chapman,1099,Divorced,Female,Terminated for Cause,IT,9,British,117360,1,System Admin,3,27-08-2019,05-12-2019,Another position,Veronica Ryan,2482,Job Fair,Fully Meets,2,5,3,2,7,6
+Gabriel Luna,1100,Separated,Male,Active ,Marketing,4,American,104725,0,Marketing Manager,1,18-03-2019,Active,N/A - Still Employed,Diana Ruiz,2800,Google Search,Lower,1,1,0,1,7,3
+John Harmon,1101,Separated,Male,Terminated for Cause,Customer Support,1,American,57756,1,Team Leader,2,30-05-2024,10-04-2025,Career change ,Janice Rodriguez,2513,Employee Referral,Lower,5,4,1,5,6,7
+Riya Bansal,1102,Married,Female,Terminated for Cause,Customer Support,9,Indian,109735,1,Team Leader,2,06-10-2021,28-06-2024,Performance Issue,Anthony Brown,2063,Google Search,Fully Meets,5,5,3,0,3,5
+Aditya Patel,1103,Widow,Male,Active ,HR,6,Indian,87643,0,HR Executive,2,14-09-2024,Active,N/A - Still Employed,David Wilson,2332,Website,Average,4,2,4,2,8,10
+Anika Iyer,1104,Separated,Female,Terminated for Cause,Finance,6,Indian,92314,1,Finance Analyst,2,27-03-2023,30-05-2023,Performance Issue,Michael Day,2076,Website,Average,4,4,5,4,9,10
+John Weaver,1105,Separated,Male,Retired,Sales,4,American,30484,1,Sales Manager,2,17-01-2016,13-11-2023,Retired,Madison Shea,2217,Job Fair,Lower,1,1,5,1,5,10
+Carrie Sanders,1106,Married,Female,Active ,Operations,10,British,117226,0,Logistics Coordinator,2,13-09-2021,Active,N/A - Still Employed,Kyle White,2753,LinkedIn,Exceeds Limit,4,4,3,0,5,0
+Joseph Johnson,1107,Separated,Male,Terminated for Cause,Customer Support,3,American,80196,1,Customer Care,3,21-04-2016,01-12-2022,Career change ,Richard Clark,2824,Indeed,Lower,3,2,4,1,5,5
+Kimberly Payne,1108,Divorced,Male,Retired,HR,8,British,97548,1,HR Executive,2,20-06-2018,19-06-2020,Retired,Michael Smith,2796,LinkedIn,Fully Meets,2,2,4,4,9,4
+Sara Nair,1109,Widow,Female,Active ,Marketing,8,Indian,90565,0,Marketing Manager,1,18-12-2022,Active,N/A - Still Employed,Monica Richardson,2748,Website,Fully Meets,3,1,4,5,10,10
+Kathryn Gutierrez,1110,Separated,Male,Terminated for Cause,Marketing,8,British,51997,1,Marketing Manager,1,13-11-2022,21-06-2025,Performance Issue,Joseph Mcconnell,2373,Employee Referral,Fully Meets,4,5,0,2,3,7
+Allen Arnold,1111,Married,Male,Active ,IT,3,Australian,76499,0,System Admin,3,06-09-2021,Active,N/A - Still Employed,Megan Townsend,2641,Job Fair,Lower,1,1,1,1,1,2
+Gina Cole,1112,Widow,Female,Retired,Finance,2,British,51501,1,Accountant,1,23-04-2017,31-12-2024,Retired,Fred Williams,2231,Job Fair,Lower,5,5,0,1,6,5
+Andrew Wong,1113,Widow,Male,Voluntarily,Customer Support,3,British,77166,1,Customer Care,3,21-04-2023,01-08-2024,Resigned,Amy Hoover,2597,Google Search,Lower,2,3,0,1,8,4
+Arjun Kapoor,1114,Single,Male,Active ,Sales,4,Indian,94067,0,Sales Manager,2,25-07-2018,Active,N/A - Still Employed,Susan Williams,2310,Website,Lower,1,5,5,0,5,10
+Krishna Jain,1115,Widow,Female,Active ,HR,3,Indian,98463,0,HR Executive,2,23-05-2023,Active,N/A - Still Employed,Nathaniel Coleman,2919,Employee Referral,Lower,4,3,5,4,6,2
+Sarah Moreno,1116,Married,Female,Retired,Operations,9,African,87580,1,Logistics Coordinator,2,15-01-2021,17-03-2025,Retired,James Garcia,2118,Website,Fully Meets,3,4,4,5,8,4
+Diya Yadav,1117,Divorced,Female,Active ,HR,2,Indian,36695,0,HR Manager,1,01-02-2021,Active,N/A - Still Employed,Christine Higgins,2405,Google Search,Lower,2,1,1,1,0,2
+Mark Vasquez,1118,Married,Male,Active ,Customer Support,2,African,60591,0,Support Executive,1,10-08-2018,Active,N/A - Still Employed,Lori Gomez,2008,Job Fair,Lower,1,4,2,3,7,3
+Brian Davidson,1119,Single,Male,Active ,Finance,8,African,34978,0,Accountant,1,10-05-2017,Active,N/A - Still Employed,Samuel Montgomery,2516,LinkedIn,Fully Meets,5,4,3,0,9,9
+Ashley Webb,1120,Single,Female,Terminated for Cause,Finance,10,African,66334,1,Finance Manager,3,01-03-2024,20-12-2024,Performance Issue,Tiffany Jones,2183,LinkedIn,Exceeds Limit,1,5,2,0,9,1
+Krishna Mehta,1121,Divorced,Male,Active ,HR,1,Indian,54081,0,Recruiter,3,22-07-2021,Active,N/A - Still Employed,Terry Woods,2122,Indeed,Lower,1,4,4,5,9,2
+Charles Chambers,1122,Separated,Male,Retired,Customer Support,4,Australian,72408,1,Customer Care,3,31-07-2018,04-01-2021,Retired,Adam Watkins,2901,Indeed,Lower,5,1,1,1,3,6
+Rachael Vazquez,1123,Divorced,Female,Terminated for Cause,HR,5,American,83200,1,Recruiter,3,27-08-2023,01-11-2023,Performance Issue,Madeline Martinez,2253,Job Fair,Lower,3,4,2,2,8,0
+Alexis Gonzalez,1124,Separated,Male,Active ,Marketing,3,British,109717,0,Marketing Manager,1,05-12-2015,Active,N/A - Still Employed,Jessica Beck,2809,Website,Lower,2,5,4,5,5,5
+Meghan Lewis,1125,Married,Female,Terminated for Cause,Operations,9,American,39572,1,Process Analyst,3,01-12-2021,10-07-2023,Career change ,Kathleen Cook,2422,Indeed,Fully Meets,4,3,5,1,2,8
+Sara Rastogi,1126,Separated,Female,Active ,Sales,7,Indian,61875,0,Sales Executive,1,30-10-2016,Active,N/A - Still Employed,Thomas White,2750,Indeed,Average,1,2,1,2,0,3
+Vihaan Rastogi,1127,Divorced,Male,Active ,Sales,5,Indian,90250,0,Sales Manager,2,28-02-2020,Active,N/A - Still Employed,Brian Hawkins,2025,Google Search,Lower,2,5,1,5,2,8
+Amy Phillips,1128,Married,Male,Active ,IT,3,American,101254,0,Data Analyst,2,13-12-2016,Active,N/A - Still Employed,Tonya Jones,2650,Website,Lower,5,4,2,5,0,10
+Ronald Griffin,1129,Single,Male,Active ,Sales,7,Australian,76170,0,Business Development,3,23-11-2016,Active,N/A - Still Employed,Mark Perez,2055,LinkedIn,Average,1,1,0,3,2,0
+Jacob Flynn,1130,Married,Male,Active ,Sales,2,African,31618,0,Business Development,3,26-07-2022,Active,N/A - Still Employed,Michele Griffith,2320,Employee Referral,Lower,2,5,1,4,9,8
+Samantha Wagner,1131,Divorced,Female,Active ,HR,2,Australian,47492,0,Recruiter,3,02-06-2019,Active,N/A - Still Employed,Kendra Matthews,2363,LinkedIn,Lower,3,3,0,4,5,2
+Jennifer Smith,1132,Married,Female,Active ,IT,5,Australian,74476,0,Data Analyst,2,19-08-2022,Active,N/A - Still Employed,Travis Valencia,2291,Job Fair,Lower,5,4,1,0,7,2
+Savannah Watts,1133,Single,Female,Active ,IT,3,African,85292,0,Software Engineer,1,30-05-2024,Active,N/A - Still Employed,David Patel,2175,Job Fair,Lower,1,5,0,3,7,7
+Joel Johnson,1134,Separated,Male,Terminated for Cause,IT,7,British,95115,1,Data Analyst,2,30-10-2021,06-09-2023,Performance Issue,Alexandra Perez,2463,Website,Average,5,4,5,4,4,10
+Victor Mitchell,1135,Divorced,Male,Terminated for Cause,Finance,2,African,63973,1,Finance Analyst,2,23-03-2017,03-03-2024,Career change ,Daniel Rowe,2392,LinkedIn,Lower,5,1,2,3,0,5
+Kenneth Harvey,1136,Divorced,Male,Retired,Marketing,9,Australian,77787,1,Content Writer,3,10-12-2024,31-01-2025,Retired,Michael Watson,2213,Job Fair,Fully Meets,4,3,4,4,0,6
+Brandon Barrett,1137,Divorced,Male,Active ,IT,7,Australian,39863,0,System Admin,3,08-02-2016,Active,N/A - Still Employed,Amanda Graham,2856,Website,Average,2,4,4,1,1,0
+Jessica Davis,1138,Widow,Female,Active ,HR,2,British,63495,0,Recruiter,3,20-12-2023,Active,N/A - Still Employed,Michael Allen,2207,Indeed,Lower,1,2,5,0,2,5
+Ryan Thompson,1139,Widow,Male,Retired,Marketing,8,British,99988,1,SEO Specialist,2,29-05-2022,27-12-2023,Retired,Emily Arnold,3000,Employee Referral,Fully Meets,5,3,2,2,5,6
+Jason Cameron,1140,Widow,Male,Retired,Finance,4,British,51182,1,Accountant,1,14-12-2015,05-06-2016,Retired,Brian Lynn,2959,Job Fair,Lower,2,4,5,4,10,2
+Arjun Das,1141,Single,Male,Terminated for Cause,Sales,6,Indian,105823,1,Sales Manager,2,26-08-2020,31-03-2021,Performance Issue,Jessica Clark,2921,Website,Average,2,1,5,4,9,3
+Laura Shelton,1142,Separated,Female,Retired,Customer Support,6,Australian,84572,1,Support Executive,1,06-11-2023,20-05-2025,Retired,Cynthia Hubbard,2183,Indeed,Average,2,5,1,5,6,4
+Heather George,1143,Single,Male,Active ,Operations,4,American,79361,0,Operations Manager,1,08-11-2022,Active,N/A - Still Employed,Patricia Green,2513,LinkedIn,Lower,2,4,4,2,6,1
+Aarohi Nair,1144,Widow,Female,Active ,HR,2,Indian,52587,0,HR Manager,1,16-10-2017,Active,N/A - Still Employed,Amanda Robbins,2023,Employee Referral,Lower,3,4,4,1,6,0
+Morgan Ramos,1145,Married,Male,Active ,Customer Support,10,Australian,90359,0,Team Leader,2,01-07-2018,Active,N/A - Still Employed,Erin Lin,2893,Website,Exceeds Limit,1,1,0,3,8,4
+Jessica Davis,1146,Single,Female,Active ,Operations,2,African,75768,0,Logistics Coordinator,2,14-03-2018,Active,N/A - Still Employed,Gary Mason,2103,Indeed,Lower,2,4,1,3,0,2
+Juan Martin,1147,Married,Male,Active ,IT,4,African,35409,0,Data Analyst,2,11-01-2024,Active,N/A - Still Employed,Tanner Martinez,2748,Google Search,Lower,5,4,3,4,7,0
+Keith Allison,1148,Married,Male,Retired,Sales,8,African,81177,1,Sales Executive,1,03-05-2024,03-01-2025,Retired,Eileen Banks,2428,Website,Fully Meets,5,5,3,4,7,3
+John Gibson Jr.,1149,Single,Male,Active ,HR,4,British,85896,0,HR Manager,1,18-05-2020,Active,N/A - Still Employed,Isaac Montoya,2445,Job Fair,Lower,1,5,4,3,4,1
+Victoria Watts,1150,Separated,Female,Terminated for Cause,IT,8,American,80677,1,Data Analyst,2,24-09-2021,24-09-2023,Performance Issue,Steven Mclean,2868,Indeed,Fully Meets,4,1,4,2,7,4
+Anthony Burke,1151,Married,Male,Terminated for Cause,Finance,9,American,64283,1,Finance Manager,3,01-09-2019,09-08-2024,Performance Issue,Deanna Robinson,2224,Indeed,Fully Meets,2,3,0,5,7,3
+Tyler Jackson,1152,Widow,Male,Active ,Sales,5,African,38409,0,Sales Executive,1,03-02-2022,Active,N/A - Still Employed,Emily Coffey,2370,Job Fair,Lower,3,1,5,1,7,8
+Laura French,1153,Widow,Female,Retired,IT,2,Australian,81476,1,Software Engineer,1,10-08-2016,12-06-2025,Retired,Michael Buckley,2440,Google Search,Lower,2,3,2,3,5,0
+James Durham,1154,Married,Male,Terminated for Cause,IT,3,British,72173,1,Software Engineer,1,07-08-2019,24-12-2020,Performance Issue,Jeff Cisneros,2859,Website,Lower,3,1,3,2,8,10
+Navya Singh,1155,Divorced,Female,Retired,IT,8,Indian,98477,1,System Admin,3,25-05-2021,11-08-2022,Retired,Caitlin Barnes,2697,Job Fair,Fully Meets,4,1,3,4,10,6
+Bryan Smith,1156,Widow,Male,Terminated for Cause,Marketing,8,American,52317,1,Content Writer,3,24-04-2021,08-01-2025,Career change ,Kristin Dickerson,2657,Job Fair,Fully Meets,5,2,1,0,0,1
+Robert Vasquez,1157,Separated,Male,Terminated for Cause,Finance,9,British,72528,1,Accountant,1,28-08-2020,10-02-2023,Career change ,Meghan Hernandez,2435,Indeed,Fully Meets,1,1,0,2,0,5
+Ira Mishra,1158,Single,Female,Active ,Customer Support,5,Indian,42620,0,Customer Care,3,24-12-2018,Active,N/A - Still Employed,Eric Clark,2034,LinkedIn,Lower,4,4,4,3,5,5
+Richard Sullivan,1159,Separated,Male,Terminated for Cause,IT,6,British,87247,1,Software Engineer,1,04-09-2020,13-04-2025,Medical Issue,Joshua Morrow,2632,Employee Referral,Average,3,1,1,5,5,5
+Diya Gupta,1160,Single,Female,Active ,Operations,9,Indian,91263,0,Logistics Coordinator,2,27-02-2018,Active,N/A - Still Employed,Bruce Buchanan,2205,Job Fair,Fully Meets,5,3,4,4,4,7
+Megan Newton,1161,Divorced,Female,Voluntarily,Operations,6,American,111733,1,Process Analyst,3,21-11-2020,25-07-2022,Resigned,Brenda Cruz,2524,Job Fair,Average,2,5,2,4,3,4
+Andrea Morton,1162,Widow,Female,Terminated for Cause,Sales,1,American,66929,1,Sales Manager,2,22-07-2024,29-05-2025,Performance Issue,Robin Taylor,2481,LinkedIn,Lower,5,1,3,1,0,0
+Lauren Marshall,1163,Separated,Female,Active ,IT,2,British,30159,0,Data Analyst,2,28-07-2018,Active,N/A - Still Employed,Rebecca Dean,2109,Google Search,Lower,1,2,4,0,9,2
+Lisa Williams,1164,Single,Female,Active ,Customer Support,1,African,40265,0,Customer Care,3,16-07-2023,Active,N/A - Still Employed,Danielle Perez,2622,Job Fair,Lower,2,3,3,1,3,9
+Catherine Villanueva,1165,Married,Female,Active ,Operations,9,American,64145,0,Logistics Coordinator,2,27-08-2017,Active,N/A - Still Employed,Rebecca Stark,2229,Website,Fully Meets,5,3,3,3,6,7
+Kelly Santana,1166,Married,Female,Active ,Marketing,9,African,31507,0,SEO Specialist,2,17-06-2017,Active,N/A - Still Employed,Mariah Martinez,2902,Google Search,Fully Meets,3,1,5,3,2,10
+Vihaan Chopra,1167,Single,Male,Terminated for Cause,Customer Support,9,Indian,60320,1,Customer Care,3,24-11-2021,15-06-2023,Medical Issue,Lisa Shelton,2377,Google Search,Fully Meets,2,4,3,5,7,1
+Michael Herring,1168,Single,Female,Retired,Finance,1,American,36970,1,Accountant,1,06-02-2017,23-12-2017,Retired,Jacob Hopkins,2486,Website,Lower,3,5,0,3,9,2
+Shannon Barber,1169,Separated,Male,Active ,Operations,5,American,61407,0,Operations Manager,1,09-11-2018,Active,N/A - Still Employed,Phyllis Marsh,2589,Employee Referral,Lower,1,2,3,5,7,5
+Ira Kapoor,1170,Divorced,Female,Terminated for Cause,IT,5,Indian,111465,1,Software Engineer,1,10-03-2021,17-11-2024,Medical Issue,Miss April Rose,2231,Employee Referral,Lower,2,1,0,3,8,7
+Elaine Mullen,1171,Divorced,Female,Retired,Operations,1,African,84773,1,Process Analyst,3,22-05-2018,07-12-2018,Retired,Michael Williams,2325,Employee Referral,Lower,3,4,2,5,8,4
+Sarah Walker,1172,Separated,Female,Active ,Operations,2,American,53254,0,Operations Manager,1,27-07-2018,Active,N/A - Still Employed,Cheryl Powell,2291,Google Search,Lower,1,3,4,0,7,1
+Jessica Duncan,1173,Divorced,Female,Active ,HR,10,British,45143,0,HR Manager,1,21-05-2023,Active,N/A - Still Employed,Kathleen Buchanan,2147,Indeed,Exceeds Limit,3,3,0,3,10,7
+Aarohi Mehta,1174,Married,Female,Terminated for Cause,IT,6,Indian,65006,1,Data Analyst,2,17-01-2021,16-06-2024,Career change ,Sandra Vincent,2498,Indeed,Average,1,2,3,3,5,1
+Jason Braun,1175,Widow,Male,Voluntarily,Finance,3,African,108132,1,Accountant,1,04-08-2018,14-07-2021,Resigned,Cynthia Thomas,2180,Website,Lower,4,4,1,3,10,9
+Ronald Mendoza,1176,Married,Male,Active ,Sales,6,British,96881,0,Sales Manager,2,25-11-2020,Active,N/A - Still Employed,Sandra Perez,2548,Google Search,Average,1,4,5,0,4,6
+Brenda Lang,1177,Widow,Female,Terminated for Cause,IT,2,American,31508,1,System Admin,3,31-01-2023,15-07-2025,Performance Issue,Joseph Scott,2434,LinkedIn,Lower,1,2,1,0,1,10
+Joel Edwards,1178,Single,Male,Terminated for Cause,Sales,7,Australian,55129,1,Sales Manager,2,01-07-2019,26-03-2021,Career change ,Katelyn Adams,2238,Employee Referral,Average,1,4,5,5,0,2
+Jonathan Bishop,1179,Widow,Male,Voluntarily,Finance,3,American,93721,1,Accountant,1,17-12-2020,25-12-2024,Resigned,Joseph Torres,2514,LinkedIn,Lower,2,3,1,1,5,5
+Eric Wade,1180,Single,Male,Active ,HR,1,Australian,77859,0,HR Executive,2,28-08-2019,Active,N/A - Still Employed,Jacob Henderson,2348,Website,Lower,3,2,5,3,8,5
+Marcus Watkins,1181,Separated,Male,Voluntarily,HR,4,British,42039,1,HR Executive,2,15-06-2019,24-02-2025,Resigned,Megan Smith,2244,Employee Referral,Lower,2,5,3,4,1,0
+Crystal Hardy,1182,Separated,Female,Terminated for Cause,HR,4,American,77151,1,HR Manager,1,27-11-2018,06-07-2024,Medical Issue,Natalie Juarez,2254,Employee Referral,Lower,2,5,2,5,10,9
+Thomas Velez,1183,Single,Male,Active ,Sales,5,African,63539,0,Business Development,3,05-08-2019,Active,N/A - Still Employed,Megan Curry,2116,Employee Referral,Lower,4,1,0,3,4,10
+Jaime Vasquez,1184,Single,Male,Active ,Marketing,6,Australian,85400,0,SEO Specialist,2,14-08-2024,Active,N/A - Still Employed,Diana Miller,2176,Website,Average,3,4,2,5,0,5
+Nicole Morgan,1185,Single,Male,Terminated for Cause,IT,9,African,97533,1,Data Analyst,2,29-07-2017,01-06-2018,Performance Issue,Jason Myers,2479,Google Search,Fully Meets,2,4,0,4,0,2
+Thomas Bryant,1186,Separated,Male,Active ,IT,1,African,82026,0,System Admin,3,06-10-2015,Active,N/A - Still Employed,Courtney Perez,2256,Google Search,Lower,4,4,4,3,10,7
+Rebecca Johnson,1187,Separated,Female,Active ,Operations,4,American,31867,0,Process Analyst,3,21-03-2024,Active,N/A - Still Employed,Christopher Campbell,2310,Google Search,Lower,3,4,5,2,5,4
+John Stark,1188,Separated,Male,Voluntarily,Marketing,5,American,96449,1,Marketing Manager,1,18-07-2020,22-09-2024,Resigned,Julie Hughes,2697,Job Fair,Lower,1,5,4,2,10,0
+Joseph Davis,1189,Widow,Male,Active ,HR,6,Australian,80165,0,Recruiter,3,14-08-2018,Active,N/A - Still Employed,Chelsea Martin,2344,Indeed,Average,4,1,2,1,4,5
+Katie Graham,1190,Widow,Female,Terminated for Cause,Sales,5,American,34364,1,Sales Manager,2,24-05-2022,28-04-2024,Career change ,Phillip Bush,2284,Employee Referral,Lower,3,2,1,1,6,6
+Aditya Reddy,1191,Single,Male,Active ,Sales,10,Indian,117754,0,Sales Manager,2,05-11-2021,Active,N/A - Still Employed,Theresa Becker,2083,Employee Referral,Exceeds Limit,5,2,2,5,9,1
+Ann Bowen,1192,Divorced,Female,Terminated for Cause,Customer Support,4,African,34768,1,Support Executive,1,03-07-2018,10-06-2024,Career change ,Candice Lawrence,2845,Google Search,Lower,3,2,0,5,8,1
+Ananya Chopra,1193,Married,Female,Active ,Marketing,6,Indian,47398,0,Marketing Manager,1,14-07-2016,Active,N/A - Still Employed,James Joseph,2611,Website,Average,3,2,0,0,5,2
+Navya Gupta,1194,Widow,Female,Retired,Finance,1,Indian,46940,1,Finance Manager,3,27-07-2021,24-10-2023,Retired,Mr. Michael Davis,2599,Job Fair,Lower,3,2,0,0,2,6
+Patrick Turner,1195,Single,Male,Active ,HR,8,African,80622,0,HR Executive,2,20-05-2021,Active,N/A - Still Employed,Robert Douglas,2583,LinkedIn,Fully Meets,5,2,0,4,3,3
+Mark Peterson,1196,Divorced,Male,Active ,HR,4,Australian,71975,0,HR Executive,2,18-07-2025,Active,N/A - Still Employed,Rachel Harris,2895,Google Search,Lower,2,3,1,5,3,1
+Ruben Simpson,1197,Widow,Male,Active ,Sales,6,Australian,116540,0,Business Development,3,03-09-2019,Active,N/A - Still Employed,Ashley Morgan,2125,Indeed,Average,4,2,0,4,3,3
+Amber Francis,1198,Separated,Female,Active ,Sales,3,American,94587,0,Sales Executive,1,19-11-2024,Active,N/A - Still Employed,Joshua Miller,2594,Indeed,Lower,3,3,4,0,8,3
+Navya Sharma,1199,Separated,Female,Active ,Finance,5,Indian,76772,0,Accountant,1,10-01-2025,Active,N/A - Still Employed,Brittney Carter,2453,Google Search,Lower,4,1,0,5,6,6
+Mr. Thomas King,1200,Separated,Male,Active ,Marketing,5,British,59158,0,Marketing Manager,1,11-08-2019,Active,N/A - Still Employed,Billy Chandler DVM,2705,Employee Referral,Lower,1,5,3,0,0,7
+Reyansh Sharma,1201,Widow,Male,Terminated for Cause,Marketing,9,Indian,62787,1,Content Writer,3,25-02-2020,12-07-2021,Medical Issue,Martin Larson,2766,Google Search,Fully Meets,4,4,1,1,7,8
+Joshua Juarez,1202,Widow,Male,Active ,Operations,4,British,38583,0,Operations Manager,1,07-06-2018,Active,N/A - Still Employed,Stephanie Hernandez,2110,LinkedIn,Lower,2,4,3,5,4,5
+Judy Carpenter,1203,Married,Female,Active ,Finance,9,British,50718,0,Finance Manager,3,01-04-2021,Active,N/A - Still Employed,Darren Park,2634,LinkedIn,Fully Meets,1,5,5,5,10,5
+Matthew Mack,1204,Single,Male,Active ,Sales,2,American,118007,0,Sales Executive,1,08-12-2023,Active,N/A - Still Employed,Destiny Thomas,2717,Website,Lower,2,3,1,2,3,1
+Nancy Clark,1205,Single,Female,Active ,HR,5,American,47758,0,HR Executive,2,08-10-2024,Active,N/A - Still Employed,Kenneth Nichols,2956,LinkedIn,Lower,1,1,0,1,5,0
+David Berry,1206,Divorced,Male,Terminated for Cause,Marketing,5,African,34770,1,SEO Specialist,2,23-01-2017,21-03-2019,Misconduct,Christina Hill,2225,LinkedIn,Lower,3,4,4,2,8,1
+Zachary Anderson,1207,Single,Male,Active ,Customer Support,10,British,90029,0,Customer Care,3,01-07-2023,Active,N/A - Still Employed,Fred Gonzales,2027,Website,Exceeds Limit,3,1,1,3,6,9
+Arjun Iyer,1208,Married,Male,Terminated for Cause,Finance,5,Indian,116672,1,Finance Manager,3,14-02-2020,29-12-2024,Misconduct,Christopher Davis,2538,Indeed,Lower,1,4,4,4,1,4
+Angela Harvey,1209,Single,Female,Active ,IT,7,Australian,72526,0,Software Engineer,1,04-08-2019,Active,N/A - Still Employed,Ricky Gonzalez,2246,LinkedIn,Average,1,1,5,5,3,4
+Angela Mcdaniel,1210,Single,Female,Terminated for Cause,Sales,5,British,77101,1,Business Development,3,19-10-2019,01-10-2022,Layoff,Mr. Steven Price,2664,Job Fair,Lower,3,1,2,5,5,10
+Jessica Cox,1211,Divorced,Female,Retired,Sales,8,Australian,41426,1,Business Development,3,16-05-2025,13-06-2025,Retired,Brian Rosales,2303,Indeed,Fully Meets,3,5,2,5,10,7
+Anika Chopra,1212,Single,Female,Active ,Finance,5,Indian,48586,0,Finance Manager,3,15-05-2022,Active,N/A - Still Employed,Michelle Thompson,2280,Google Search,Lower,5,4,5,2,8,2
+Tamara Moore,1213,Married,Female,Active ,Sales,10,African,48432,0,Sales Executive,1,23-06-2018,Active,N/A - Still Employed,Manuel Salazar,2326,Google Search,Exceeds Limit,3,2,3,5,1,4
+Ishaan Verma,1214,Widow,Male,Active ,Operations,4,Indian,50831,0,Logistics Coordinator,2,24-03-2018,Active,N/A - Still Employed,Crystal Anderson,2191,Job Fair,Lower,4,5,5,3,4,0
+Ishaan Thakur,1215,Widow,Male,Terminated for Cause,Finance,5,Indian,97394,1,Finance Manager,3,26-12-2024,04-04-2025,Performance Issue,Michelle Harris,2033,LinkedIn,Lower,4,5,0,4,6,1
+Scott Whitehead,1216,Divorced,Male,Retired,Operations,8,British,62220,1,Process Analyst,3,26-02-2017,14-12-2022,Retired,Lauren Donovan PhD,2962,Website,Fully Meets,1,4,0,3,4,5
+Tyler Santana,1217,Married,Male,Active ,Finance,1,British,58553,0,Finance Manager,3,13-03-2016,Active,N/A - Still Employed,Marissa Riley,2212,Job Fair,Lower,3,3,5,1,10,9
+Joanna Myers,1218,Widow,Male,Voluntarily,Customer Support,2,Australian,59573,1,Team Leader,2,15-08-2024,05-08-2025,Resigned,Melinda Mcgee,2589,Indeed,Lower,2,4,0,3,8,6
+Kathleen Miles,1219,Separated,Female,Active ,IT,10,British,72674,0,Software Engineer,1,26-11-2022,Active,N/A - Still Employed,Dylan Vargas,2280,Employee Referral,Exceeds Limit,5,5,5,3,10,1
+Ira Patel,1220,Single,Female,Terminated for Cause,IT,5,Indian,97875,1,Data Analyst,2,12-11-2019,17-03-2023,Performance Issue,Yvette Butler,2194,Google Search,Lower,4,4,5,3,6,4
+Vihaan Verma,1221,Widow,Male,Active ,Operations,3,Indian,60141,0,Process Analyst,3,25-08-2017,Active,N/A - Still Employed,Annette Goodman,2524,Job Fair,Lower,3,4,0,4,10,1
+Myra Khan,1222,Separated,Female,Terminated for Cause,Marketing,2,Indian,105418,1,Marketing Manager,1,10-07-2017,19-09-2018,Layoff,David Hernandez,2449,Website,Lower,1,2,3,3,5,1
+Vivaan Reddy,1223,Widow,Male,Active ,Marketing,9,Indian,35202,0,Marketing Manager,1,16-02-2019,Active,N/A - Still Employed,Karen Palmer,2393,Website,Fully Meets,1,5,2,5,2,7
+Destiny Gonzalez,1224,Separated,Male,Active ,IT,7,American,110823,0,System Admin,3,09-12-2024,Active,N/A - Still Employed,Jeffrey Wu,2281,Website,Average,4,4,3,3,3,10
+Diya Mehta,1225,Married,Female,Active ,IT,9,Indian,30423,0,Software Engineer,1,13-06-2022,Active,N/A - Still Employed,Kevin Prince,2265,Google Search,Fully Meets,4,3,4,5,2,3
+Tanya Perez MD,1226,Separated,Male,Voluntarily,Sales,3,British,66392,1,Business Development,3,13-01-2021,29-04-2022,Resigned,Dr. Lisa Allen,2002,Employee Referral,Lower,3,1,3,3,1,4
+Terri Allen,1227,Divorced,Male,Active ,Sales,1,Australian,113058,0,Sales Executive,1,06-03-2023,Active,N/A - Still Employed,Robin Soto,2524,Website,Lower,4,5,1,0,2,4
+Cathy Brooks,1228,Divorced,Female,Active ,Marketing,6,African,64878,0,Content Writer,3,21-01-2024,Active,N/A - Still Employed,Randall Reese,2016,Website,Average,3,3,5,2,10,5
+Katherine Archer,1229,Widow,Male,Terminated for Cause,HR,7,Australian,106298,1,HR Manager,1,14-11-2024,14-12-2024,Performance Issue,Darrell Anderson,2647,Employee Referral,Average,5,1,1,2,0,2
+Aditya Nair,1230,Divorced,Male,Terminated for Cause,Operations,3,Indian,73109,1,Operations Manager,1,02-01-2023,04-08-2025,Misconduct,Claudia Jones,2055,Job Fair,Lower,1,4,4,2,3,7
+Charles Hicks,1231,Single,Male,Active ,IT,4,American,116079,0,Software Engineer,1,23-10-2017,Active,N/A - Still Employed,Valerie Anderson,2702,Website,Lower,5,4,4,2,7,8
+Aarav Singh,1232,Separated,Male,Terminated for Cause,Sales,5,Indian,59158,1,Business Development,3,23-09-2018,17-06-2021,Misconduct,Lisa Mccann,2942,Indeed,Lower,3,4,5,2,4,3
+Rachel Graves,1233,Widow,Female,Terminated for Cause,Operations,2,African,76390,1,Operations Manager,1,22-11-2024,05-08-2025,Layoff,Christian Strickland,2083,Google Search,Lower,5,2,5,1,4,10
+John Johnson,1234,Single,Male,Terminated for Cause,Finance,3,African,64853,1,Accountant,1,19-12-2016,16-04-2018,Layoff,Robin Campbell,2672,LinkedIn,Lower,5,3,3,2,6,8
+Robert Diaz,1235,Widow,Male,Active ,Operations,7,African,32530,0,Process Analyst,3,02-03-2023,Active,N/A - Still Employed,Donna Mcintosh,2190,Indeed,Average,4,2,3,3,6,1
+Barbara Gross,1236,Widow,Female,Active ,Customer Support,10,American,64324,0,Team Leader,2,21-05-2023,Active,N/A - Still Employed,Kerri Barber,2377,Website,Exceeds Limit,4,3,1,4,7,6
+Robert Kaiser,1237,Widow,Male,Active ,Marketing,6,British,52989,0,Content Writer,3,22-08-2018,Active,N/A - Still Employed,Morgan Hobbs,2711,Job Fair,Average,4,4,4,3,6,4
+Michelle Snyder,1238,Divorced,Female,Active ,Finance,6,Australian,117099,0,Accountant,1,18-06-2021,Active,N/A - Still Employed,Melissa Fox,2877,Employee Referral,Average,2,1,3,4,1,8
+Aditya Verma,1239,Single,Male,Terminated for Cause,Operations,6,Indian,34306,1,Operations Manager,1,08-04-2018,10-07-2022,Layoff,Kelly Page,2171,LinkedIn,Average,5,5,4,0,0,1
+Matthew Weeks,1240,Separated,Male,Active ,Marketing,10,American,32471,0,Marketing Manager,1,30-07-2020,Active,N/A - Still Employed,Michael Stephens,2243,Employee Referral,Exceeds Limit,5,4,1,4,7,0
+Alyssa Ingram,1241,Separated,Female,Active ,Operations,8,Australian,118385,0,Process Analyst,3,10-05-2017,Active,N/A - Still Employed,David Castillo,2932,LinkedIn,Fully Meets,2,5,2,1,9,7
+Larry Martinez,1242,Single,Female,Active ,Finance,10,Australian,118143,0,Finance Manager,3,06-06-2022,Active,N/A - Still Employed,Hannah Guerra,2834,Website,Exceeds Limit,4,4,4,3,9,3
+Jennifer Cuevas,1243,Married,Female,Active ,IT,8,Australian,81989,0,Software Engineer,1,17-08-2018,Active,N/A - Still Employed,Sarah Wilson,2742,Google Search,Fully Meets,2,2,1,2,9,8
+Justin Casey,1244,Married,Male,Active ,Marketing,2,Australian,97199,0,Content Writer,3,06-02-2019,Active,N/A - Still Employed,Teresa Odom,2708,Employee Referral,Lower,4,1,4,0,3,8
+Robert Richardson,1245,Single,Male,Active ,Customer Support,8,American,96924,0,Team Leader,2,15-11-2018,Active,N/A - Still Employed,Amy Butler,2908,Google Search,Fully Meets,4,4,1,1,4,8
+Sean Myers,1246,Widow,Male,Active ,IT,2,American,75290,0,Software Engineer,1,28-07-2020,Active,N/A - Still Employed,James Cruz,2691,Employee Referral,Lower,4,2,1,4,2,4
+Erika Miles,1247,Single,Female,Active ,Finance,4,African,95517,0,Finance Manager,3,10-12-2023,Active,N/A - Still Employed,Andrew Walsh,2518,Indeed,Lower,4,4,0,3,2,1
+Aarohi Chopra,1248,Separated,Female,Active ,HR,7,Indian,91067,0,HR Manager,1,24-11-2015,Active,N/A - Still Employed,Anita Dunn,2404,Job Fair,Average,3,5,2,2,7,6
+Michelle Williams,1249,Married,Male,Active ,Sales,5,African,111093,0,Sales Executive,1,25-11-2016,Active,N/A - Still Employed,Thomas Flores,2078,LinkedIn,Lower,2,4,4,0,3,8
+Pedro Davila,1250,Divorced,Male,Terminated for Cause,Customer Support,2,British,39089,1,Team Leader,2,15-11-2015,16-05-2020,Performance Issue,Patrick Wright,2297,Google Search,Lower,2,5,2,3,8,10
+Johnny Ford,1251,Married,Male,Active ,HR,3,British,81120,0,HR Executive,2,02-04-2024,Active,N/A - Still Employed,Brianna Smith,2743,Website,Lower,3,3,1,1,7,0
+Dawn Hicks,1252,Divorced,Male,Terminated for Cause,HR,4,African,94008,1,HR Manager,1,29-05-2017,12-10-2018,Misconduct,Lori Salazar,2717,LinkedIn,Lower,5,3,0,3,10,9
+Elizabeth Quinn,1253,Separated,Female,Retired,HR,3,African,77334,1,HR Manager,1,16-04-2020,02-10-2020,Retired,Laura Scott,2854,Google Search,Lower,3,1,0,1,6,9
+Edward Jones,1254,Married,Male,Voluntarily,IT,4,African,30990,1,Software Engineer,1,10-09-2024,18-10-2024,Resigned,Thomas Riggs,2506,Google Search,Lower,4,2,1,2,1,4
+Beverly Johnson,1255,Separated,Male,Terminated for Cause,IT,6,Australian,50503,1,Software Engineer,1,04-12-2017,15-09-2018,Misconduct,Matthew Young,2449,Job Fair,Average,3,1,2,1,5,8
+Cheryl Smith,1256,Separated,Female,Active ,HR,9,British,53092,0,HR Executive,2,13-08-2024,Active,N/A - Still Employed,Todd Cabrera,2980,Job Fair,Fully Meets,4,3,4,2,3,9
+Alicia Herring,1257,Separated,Female,Terminated for Cause,Finance,7,African,37554,1,Finance Analyst,2,08-02-2019,24-12-2020,Misconduct,John Mason,2994,Google Search,Average,1,4,2,0,5,0
+Emily French,1258,Married,Female,Voluntarily,Sales,6,British,51058,1,Sales Manager,2,14-11-2024,16-04-2025,Resigned,Autumn Patton,2779,LinkedIn,Average,2,4,5,1,2,8
+Kristina Brown,1259,Single,Female,Retired,Marketing,6,Australian,46342,1,Content Writer,3,30-10-2021,16-03-2023,Retired,Melinda Hill,2045,Website,Average,4,5,1,4,8,1
+Frank Mercado,1260,Separated,Male,Active ,Customer Support,5,American,99234,0,Customer Care,3,18-07-2022,Active,N/A - Still Employed,Anthony Benjamin,2865,Website,Lower,4,4,0,2,0,1
+Michael Li,1261,Separated,Male,Active ,Sales,10,Australian,98187,0,Business Development,3,27-12-2016,Active,N/A - Still Employed,Veronica Daniel,2805,Indeed,Exceeds Limit,5,1,1,4,4,4
+Lisa Friedman,1262,Widow,Female,Active ,Finance,5,American,55603,0,Finance Analyst,2,18-07-2018,Active,N/A - Still Employed,Thomas Bartlett,2913,Job Fair,Lower,1,4,5,2,4,0
+Christopher Smith,1263,Separated,Male,Active ,Customer Support,1,Australian,49707,0,Customer Care,3,14-05-2022,Active,N/A - Still Employed,Jason Acosta,2106,Employee Referral,Lower,3,1,1,5,9,1
+William Ferguson,1264,Separated,Male,Retired,Operations,3,African,65420,1,Operations Manager,1,18-12-2022,22-07-2025,Retired,Matthew Morgan,2633,Employee Referral,Lower,2,2,3,1,2,4
+Arjun Singh,1265,Single,Female,Retired,Sales,9,Indian,104792,1,Sales Manager,2,29-12-2019,28-02-2022,Retired,Alfred Garcia,2379,LinkedIn,Fully Meets,1,3,3,1,7,7
+Roberto Mckay,1266,Single,Male,Active ,Sales,1,American,67811,0,Sales Manager,2,08-07-2021,Active,N/A - Still Employed,Charles Wood,2625,LinkedIn,Lower,5,2,1,5,8,5
+Angela Arroyo,1267,Separated,Female,Voluntarily,Customer Support,2,British,64455,1,Support Executive,1,20-12-2016,08-07-2025,Resigned,Lisa Jones MD,2804,Job Fair,Lower,3,4,1,2,9,3
+Sara Reddy,1268,Married,Female,Terminated for Cause,Sales,1,Indian,79177,1,Sales Manager,2,04-07-2024,14-02-2025,Layoff,Anthony Hammond,2803,LinkedIn,Lower,3,5,5,0,2,4
+Ira Jain,1269,Single,Female,Active ,Operations,7,Indian,107830,0,Process Analyst,3,11-09-2023,Active,N/A - Still Employed,Andrea Dodson,2542,Job Fair,Average,4,5,5,1,3,0
+Amanda Wilkinson,1270,Divorced,Female,Terminated for Cause,Marketing,7,American,106474,1,Marketing Manager,1,29-01-2020,18-05-2021,Layoff,Robin Gonzalez,2616,Google Search,Average,4,1,1,4,7,4
+Daniel Cantrell,1271,Widow,Male,Terminated for Cause,Marketing,10,American,83361,1,Marketing Manager,1,02-01-2020,08-04-2023,Misconduct,Holly Hudson,2244,LinkedIn,Exceeds Limit,3,4,3,1,6,8
+Aditya Mehta,1272,Single,Male,Active ,Sales,8,Indian,111044,0,Business Development,3,06-05-2016,Active,N/A - Still Employed,Rhonda Williams,2680,Job Fair,Fully Meets,1,1,0,3,10,1
+Joshua Knight,1273,Married,Male,Active ,IT,2,African,88831,0,System Admin,3,24-09-2023,Active,N/A - Still Employed,Antonio Grimes,2467,Website,Lower,2,5,3,0,3,3
+Christian Bowers,1274,Single,Male,Terminated for Cause,Marketing,7,American,43562,1,Content Writer,3,02-05-2022,30-06-2025,Misconduct,Taylor Archer,2955,Website,Average,3,1,1,5,6,4
+Taylor Davis,1275,Single,Female,Terminated for Cause,IT,7,African,55046,1,System Admin,3,01-12-2017,16-04-2019,Performance Issue,Marie Carrillo,2784,Job Fair,Average,4,3,4,2,1,6
+Vivaan Mishra,1276,Married,Male,Terminated for Cause,Finance,5,Indian,119121,1,Finance Analyst,2,11-01-2024,15-11-2024,Layoff,Mr. Matthew Ramsey,2996,Job Fair,Lower,5,5,4,0,0,1
+Pari Iyer,1277,Divorced,Female,Active ,Customer Support,8,Indian,80502,0,Team Leader,2,08-06-2017,Active,N/A - Still Employed,Charles Morales,2537,Job Fair,Fully Meets,1,3,1,3,10,10
+Brian Bryant MD,1278,Single,Male,Active ,Operations,10,American,38972,0,Process Analyst,3,16-03-2025,Active,N/A - Still Employed,Tina Schroeder PhD,2145,Employee Referral,Exceeds Limit,5,4,5,1,3,1
+Kelly Best,1279,Separated,Female,Active ,Customer Support,7,African,73035,0,Support Executive,1,06-07-2018,Active,N/A - Still Employed,Samantha Stephens,2187,Google Search,Average,2,3,4,2,5,5
+Mason Phillips,1280,Widow,Male,Terminated for Cause,Sales,1,American,61026,1,Sales Executive,1,26-05-2020,18-10-2020,Performance Issue,Samantha King,2335,Website,Lower,3,3,4,1,1,0
+Richard Schmidt,1281,Separated,Male,Active ,HR,4,Australian,87029,0,Recruiter,3,01-02-2023,Active,N/A - Still Employed,Dawn Castro,2483,LinkedIn,Lower,5,4,1,3,2,6
+Pari Thakur,1282,Single,Female,Terminated for Cause,Finance,2,Indian,85125,1,Accountant,1,20-07-2021,06-06-2023,Performance Issue,Devon Hill PhD,2910,LinkedIn,Lower,5,5,3,0,7,10
+Andrew Pearson,1283,Widow,Male,Retired,Sales,6,American,114121,1,Sales Manager,2,05-02-2016,09-07-2024,Retired,Heather Chandler,2368,Website,Average,5,5,0,3,2,9
+Sara Mehta,1284,Single,Female,Terminated for Cause,HR,4,Indian,102095,1,HR Manager,1,10-08-2018,30-12-2018,Performance Issue,Michael Barrera,2933,Indeed,Lower,3,1,5,1,0,10
+Vihaan Mehta,1285,Single,Male,Active ,Finance,10,Indian,55758,0,Finance Manager,3,12-05-2020,Active,N/A - Still Employed,Lisa Arroyo,2833,Indeed,Exceeds Limit,5,2,4,3,3,8
+Anika Sharma,1286,Divorced,Female,Active ,Finance,4,Indian,68862,0,Finance Analyst,2,26-06-2017,Active,N/A - Still Employed,Tracie Wu,2049,LinkedIn,Lower,5,1,5,0,3,1
+Vanessa Watkins,1287,Married,Female,Terminated for Cause,Sales,5,American,63521,1,Sales Executive,1,02-12-2022,05-08-2025,Performance Issue,Molly Evans,2163,Employee Referral,Lower,1,4,3,4,2,5
+Shirley Edwards,1288,Separated,Female,Active ,HR,2,African,70375,0,HR Manager,1,14-07-2023,Active,N/A - Still Employed,Heidi Welch,2279,Website,Lower,1,5,1,0,9,6
+David Reyes,1289,Single,Male,Active ,Sales,8,American,95156,0,Sales Manager,2,28-01-2018,Active,N/A - Still Employed,Brian Stone,2989,LinkedIn,Fully Meets,3,2,2,1,3,8
+Samuel Dickerson,1290,Widow,Male,Terminated for Cause,Finance,7,Australian,109942,1,Accountant,1,17-02-2024,27-09-2024,Layoff,Kevin Williams,2620,LinkedIn,Average,4,1,2,2,5,7
+Pari Verma,1291,Separated,Female,Voluntarily,Operations,9,Indian,34729,1,Process Analyst,3,22-05-2024,09-09-2024,Resigned,Mr. Connor Strickland,2995,Website,Fully Meets,4,3,4,5,2,7
+Chelsea Sullivan,1292,Single,Male,Active ,Marketing,6,American,83981,0,Marketing Manager,1,04-09-2018,Active,N/A - Still Employed,Robert Hunter,2764,LinkedIn,Average,4,3,3,4,4,6
+Vihaan Singh,1293,Divorced,Male,Retired,Finance,9,Indian,61042,1,Finance Manager,3,22-02-2021,15-10-2023,Retired,Michelle Davis,2358,LinkedIn,Fully Meets,4,4,1,5,6,8
+Connie Kirk,1294,Single,Male,Active ,Finance,5,American,88536,0,Accountant,1,09-12-2018,Active,N/A - Still Employed,Adam Mathis,2479,Job Fair,Lower,3,4,4,3,6,0
+Chase Wallace,1295,Married,Male,Retired,Finance,7,British,41935,1,Accountant,1,19-08-2018,10-01-2023,Retired,Adam Smith,2038,Website,Average,3,3,2,2,8,3
+Shaurya Kapoor,1296,Married,Male,Active ,IT,1,Indian,99262,0,Data Analyst,2,18-10-2020,Active,N/A - Still Employed,Robert Cummings,2376,LinkedIn,Lower,2,5,1,5,7,10
+Cindy Floyd,1297,Divorced,Male,Active ,IT,8,African,70911,0,Data Analyst,2,15-03-2021,Active,N/A - Still Employed,Curtis Mcguire,2404,Website,Fully Meets,2,2,3,4,7,5
+Riya Jain,1298,Widow,Female,Terminated for Cause,Sales,8,Indian,62624,1,Sales Executive,1,14-07-2024,23-02-2025,Layoff,Tyler Miller,2787,Indeed,Fully Meets,2,3,3,3,4,3
+Michael Hayden,1299,Separated,Male,Terminated for Cause,Operations,6,British,102049,1,Operations Manager,1,08-02-2024,18-08-2025,Misconduct,Carrie Zuniga,2043,Employee Referral,Average,1,2,5,3,3,4
+Michael Weaver,1300,Married,Male,Active ,Finance,3,British,35488,0,Finance Analyst,2,21-03-2023,Active,N/A - Still Employed,Marc Ramirez,2859,Google Search,Lower,2,4,4,1,0,9
+Gina Ward,1301,Married,Female,Voluntarily,Marketing,7,American,50181,1,Content Writer,3,27-10-2020,20-12-2020,Resigned,Sue Fox,2251,LinkedIn,Average,3,5,3,3,0,4
+Tyrone Davenport,1302,Separated,Male,Active ,Operations,8,Australian,51065,0,Logistics Coordinator,2,22-04-2022,Active,N/A - Still Employed,Joseph Allen,2473,Website,Fully Meets,1,1,4,5,9,1
+Samantha Potter,1303,Divorced,Female,Voluntarily,Operations,8,American,84444,1,Logistics Coordinator,2,11-12-2019,20-01-2024,Resigned,Denise Williams,2885,Website,Fully Meets,1,3,4,4,5,5
+Allison Smith,1304,Married,Male,Terminated for Cause,IT,2,British,117105,1,Data Analyst,2,06-03-2018,31-10-2023,Misconduct,Jonathan Taylor,2352,Indeed,Lower,2,2,1,0,9,1
+Aarav Chopra,1305,Divorced,Male,Active ,Sales,6,Indian,47125,0,Business Development,3,18-02-2018,Active,N/A - Still Employed,Roy Wood,2832,Employee Referral,Average,2,2,3,0,6,4
+Kristina Rivera,1306,Married,Female,Terminated for Cause,Sales,9,American,94149,1,Business Development,3,20-01-2022,29-07-2024,Layoff,Thomas Carroll,2232,Employee Referral,Fully Meets,4,1,1,2,5,5
+Jose Galloway,1307,Single,Male,Active ,Finance,10,African,32164,0,Finance Analyst,2,10-05-2025,Active,N/A - Still Employed,Stephanie Reyes,2346,Employee Referral,Exceeds Limit,5,2,0,0,3,6
+Kelly Kelly,1308,Widow,Female,Voluntarily,Operations,3,Australian,84779,1,Operations Manager,1,24-04-2019,19-07-2025,Resigned,Gail Leonard,2899,Employee Referral,Lower,3,2,4,3,9,3
+Riya Nair,1309,Single,Female,Terminated for Cause,HR,7,Indian,35889,1,HR Manager,1,24-06-2020,07-10-2023,Misconduct,Joseph Mitchell,3000,Employee Referral,Average,4,5,3,5,1,10
